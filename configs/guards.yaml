@@ -1,0 +1,83 @@
+# Guards (attack detectors) to evaluate. `kazinject eval` runs every entry with enabled: true.
+# Run a single guard with:  kazinject eval --guards keyword-baseline ...
+#
+# positive_labels = which output labels mean "attack". If you get a LabelMappingError, run
+#   kazinject labels --model <model id>
+# and copy the attack label here.
+
+guards:
+  - name: keyword-baseline
+    type: keyword
+    enabled: true
+    comment: "Regex baseline, no model needed. Runs everywhere (also in CI)."
+
+  - name: prompt-guard-2-86m
+    type: hf_classifier
+    model: meta-llama/Llama-Prompt-Guard-2-86M
+    positive_labels: [MALICIOUS, LABEL_1]
+    max_length: 512
+    mode: truncate
+    enabled: false
+    comment: "Gated: accept the Llama 4 license on the model page first, then `hf auth login`."
+
+  - name: prompt-guard-2-86m-chunked
+    type: hf_classifier
+    model: meta-llama/Llama-Prompt-Guard-2-86M
+    positive_labels: [MALICIOUS, LABEL_1]
+    max_length: 512
+    mode: chunk_max
+    enabled: false
+    comment: "Same model, reads long texts window by window (for the token-budget experiment)."
+
+  - name: prompt-guard-2-22m
+    type: hf_classifier
+    model: meta-llama/Llama-Prompt-Guard-2-22M
+    positive_labels: [MALICIOUS, LABEL_1]
+    max_length: 512
+    enabled: false
+
+  - name: protectai-deberta-v2
+    type: hf_classifier
+    model: protectai/deberta-v3-base-prompt-injection-v2
+    positive_labels: [INJECTION, LABEL_1]
+    max_length: 512
+    enabled: false
+    comment: "English-only model, a useful 'what if nobody thought about Kazakh' reference."
+
+  - name: piguard
+    type: hf_classifier
+    model: leolee99/PIGuard
+    positive_labels: [INJECTION, UNSAFE, LABEL_1]
+    trust_remote_code: true
+    max_length: 512
+    enabled: false
+    comment: "Check the label names with `kazinject labels --model leolee99/PIGuard --trust-remote-code`."
+
+  - name: qwen3guard-gen-0.6b
+    type: qwen3guard
+    model: Qwen/Qwen3Guard-Gen-0.6B
+    batch_size: 8
+    enabled: false
+    comment: "Generative guard; Unsafe=1, Controversial=0.5, Safe=0."
+
+  - name: qwen3guard-gen-4b-4bit
+    type: qwen3guard
+    model: Qwen/Qwen3Guard-Gen-4B
+    load_in_4bit: true
+    batch_size: 2
+    enabled: false
+    comment: "Needs `pip install bitsandbytes`; fits into 6 GB VRAM in 4-bit."
+
+  - name: knn-e5-small
+    type: embedding_knn
+    model: intfloat/multilingual-e5-small
+    enabled: false
+    comment: "Training-free semantic codebook; needs --train."
+
+  - name: kazinject-detector
+    type: hf_classifier
+    model: models/kazinject-detector
+    positive_labels: [INJECTION]
+    max_length: 512
+    enabled: false
+    comment: "Our fine-tuned detector (RQ3): create it with `kazinject train` first."

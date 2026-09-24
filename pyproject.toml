@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=77"]  # 77+ understands `license = "MIT"`
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kazinject"
+version = "0.2.0"
+description = "Benchmark and defences for prompt-injection detection in Kazakh-language LLM applications"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Akylbek Ongarbekov" }, { name = "Dinmukhamed Sabituly" }]
+keywords = ["prompt injection", "LLM security", "guardrails", "Kazakh", "benchmark"]
+dependencies = [
+    "numpy>=1.24",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+# Everything needed to run neural guards on your GPU (install torch first, see docs/GUIDE_ru.md)
+models = [
+    "transformers>=4.46",
+    "sentence-transformers>=3.0",
+    "accelerate>=0.30",
+    "sentencepiece>=0.2",
+    "protobuf>=4.25",
+]
+# Downloading public datasets and translating with NLLB
+data = ["datasets>=2.19"]
+# The web demo (`kazinject app`)
+demo = ["gradio>=5.0"]
+dev = ["pytest>=8.0", "ruff>=0.15,<0.16"]
+
+[project.urls]
+Repository = "https://github.com/Drum1er/kazinject"
+
+[project.scripts]
+kazinject = "kazinject.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

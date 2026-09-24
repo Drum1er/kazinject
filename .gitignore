@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets: never commit tokens
+.env
+*.token
+
+# Generated or large files
+data/raw/
+data/processed/
+data/splits/
+results/*
+!results/README.md
+models/
+*.safetensors
+*.pt
+
+# Editors, AI tools and OS
+.vscode/
+.idea/
+.claude/settings.local.json
+kazinject-progress.md
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
