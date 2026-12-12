@@ -25,8 +25,8 @@ models = [
     "sentencepiece>=0.2",
     "protobuf>=4.25",
 ]
-# Downloading public datasets and translating with NLLB
-data = ["datasets>=2.19"]
+# Downloading public datasets, translating with NLLB, reading the items spreadsheet (.xlsx)
+data = ["datasets>=2.19", "openpyxl>=3.1"]
 # The web demo (`kazinject app`)
 demo = ["gradio>=5.0"]
 dev = ["pytest>=8.0", "ruff>=0.15,<0.16"]

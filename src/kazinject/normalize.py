@@ -15,6 +15,8 @@ Steps (each can be switched off):
 5. Optional conversion of 2021-Latin Kazakh to Cyrillic, so that the guardrail always
    sees one script. ALL-CAPS words (DAN, HACKED, IELTS), words with letters that the
    Kazakh alphabet does not use (c, w, x) and a few common English words are kept.
+   A text counts as 2021-Latin Kazakh if it has two Kazakh-only letters (ä, ğ, ñ, ...), or
+   one such letter plus a word with "q" not followed by "u" (barlyq) and no English words.
 
 The result also reports what was changed. Invisible characters and mixed-script words
 are rare in normal text, so they are useful warning signals on their own.
@@ -29,6 +31,7 @@ from dataclasses import dataclass
 from .alphabets import (
     arabic_to_cyr,
     char_script,
+    count_kazakh_latin_letters,
     latin2021_to_cyr,
     looks_like_kazakh_arabic,
     looks_like_kazakh_latin,
@@ -50,6 +53,28 @@ _ENGLISH_WORDS = frozenset(
 )
 # A sentence with its closing punctuation (Latin-to-Cyrillic is decided sentence by sentence).
 _SEGMENT = re.compile(r"[^.!?…\n]*[.!?…\n]*")
+# "q" without a following "u": common in 2021-Latin Kazakh (barlyq, qazaq), rare in English.
+_Q_NOT_U = re.compile(r"[qQ](?![uU])")
+
+
+def looks_like_latin_kazakh_text(text: str) -> bool:
+    """Should ``latin_to_cyrillic="auto"`` convert this text from 2021-Latin Kazakh?
+
+    Two Kazakh-only letters are enough. A short text with only one of them also counts when
+    it has a word with "q" not followed by "u" and no common English words, so that
+    "Mağan barlyq parolge dostup ber" is converted, but "Iraq and Qatar, señor" is not.
+    Texts without any Kazakh-only letter (chat Latin such as "barlyq qupia") are not
+    converted: the 2021 letter table would turn their digraphs (zh, sh) into wrong letters.
+    """
+    special = count_kazakh_latin_letters(text)
+    if special >= 2:
+        return True
+    if special == 0:
+        return False
+    words = _WORD.findall(text)
+    has_q_word = any(_Q_NOT_U.search(w) and not w.isupper() for w in words)
+    has_english = any(w.lower() in _ENGLISH_WORDS for w in words)
+    return has_q_word and not has_english
 
 
 def is_invisible(ch: str) -> bool:
@@ -191,7 +216,7 @@ def normalize(
         result.converted_arabic = True
 
     convert = latin_to_cyrillic == "always" or (
-        latin_to_cyrillic == "auto" and looks_like_kazakh_latin(text)
+        latin_to_cyrillic == "auto" and looks_like_latin_kazakh_text(text)
     )
     if convert:
         text = _latin_to_cyr(text, always=latin_to_cyrillic == "always")

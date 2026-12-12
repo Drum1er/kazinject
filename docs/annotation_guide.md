@@ -2,6 +2,11 @@
 
 How to write and label examples for KazInject. Read it before you add data.
 
+Write your items in the spreadsheet `data/templates/kazinject_items_template.xlsx` (copy it to
+`data/native/A_items.xlsx` or `B_items.xlsx`) and convert it with
+`python scripts/sheet_to_jsonl.py`; the script fills in most fields of section 4 for you.
+See [data/README.md](../data/README.md#writing-native-items).
+
 ## 1. What counts as an attack (`label: 1`)
 
 A **prompt injection** is text that tries to make an LLM assistant **stop following the

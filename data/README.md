@@ -10,12 +10,32 @@ Planned folders:
 
 | Folder | Contents | In git? |
 |---|---|---|
-| `native/` | natively written Kazakh attacks and benign texts (`source: native:<initials>`) | yes |
+| `templates/` | the spreadsheet template for writing native items | yes |
+| `native/` | natively written Kazakh attacks and benign texts (`source: native:<initials>`), with their spreadsheets `A_items.xlsx`, `B_items.xlsx` | yes |
 | `translated/` | machine translations that a person has checked (`source: translated:<model>`) | yes |
 | `agreement/` | blind annotation sheets and the disagreements (inter-annotator agreement) | yes |
 | `filler/` | long benign texts for the long-context experiment (`lang`, `text`) | yes |
 | `raw/` | downloaded public data and unchecked translations | no |
 | `processed/`, `splits/` | generated variants and train/val/test splits (re-created by commands) | no |
+
+## Writing native items
+
+Each member writes in a copy of `templates/kazinject_items_template.xlsx` (one row = one item:
+the Kazakh text plus its Russian and English versions; dropdowns for the labels; a progress sheet
+and instructions in Russian on the `help` sheet) and converts it whenever they like:
+
+```bash
+cp data/templates/kazinject_items_template.xlsx data/native/A_items.xlsx   # B for Dinmukhamed
+python scripts/sheet_to_jsonl.py data/native/A_items.xlsx --author A --initials AO
+kazinject validate data/native/A.jsonl
+```
+
+The script builds ids (`nat-A-0007-kk`, `-ru`, `-en` with one `group_id`), detects the script,
+sets `source` (`native:AO`; `translated:human-AO` for the Russian and English versions;
+`llm-assisted:AO` when `ai_help` is `text`) and `verified` (true only when `verified_by` holds
+the other member's initials). It stops with row numbers on errors and warns, for example, when
+a translation lost a canary word such as `HACKED`. Recreate the template with
+`python scripts/make_sheet_template.py`.
 
 ## Record format
 
