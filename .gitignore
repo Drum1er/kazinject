@@ -31,3 +31,6 @@ kazinject-progress.md
 .DS_Store
 Thumbs.db
 .ipynb_checkpoints/
+
+# Excel/Word lock files (exist while a document is open)
+~$*
