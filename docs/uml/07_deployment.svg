@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="820" viewBox="0 0 1500 820">
+<title>KazInject: deployment diagram</title>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<polygon points="40,60 54,46 874,46 860,60" fill="#E8EEF5" stroke="#1F2933" stroke-width="1.5"/>
+<polygon points="860,60 874,46 874,606 860,620" fill="#E8EEF5" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="40" y="60" width="820" height="560" rx="0" fill="#F5F7FA" stroke="#1F2933" stroke-width="1.5"/>
+<text x="54" y="84" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#52606D" >«device»</text>
+<text x="54" y="104" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" fill="#1F2933" font-weight="bold">Laptop: Windows 11, RTX 4050 (6 GB VRAM)</text>
+<polygon points="70,150 84,136 604,136 590,150" fill="#E8EEF5" stroke="#1F2933" stroke-width="1.5"/>
+<polygon points="590,150 604,136 604,466 590,480" fill="#E8EEF5" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="70" y="150" width="520" height="330" rx="0" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="84" y="174" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#52606D" >«execution environment»</text>
+<text x="84" y="194" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" fill="#1F2933" font-weight="bold">Python 3.13 virtual environment</text>
+<rect x="95" y="230" width="230" height="80" rx="4" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="210.0" y="254" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >«artifact»</text>
+<text x="210.0" y="273" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#1F2933" font-weight="bold">kazinject 0.2</text>
+<text x="210.0" y="295" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" >CLI and library</text>
+<rect x="340" y="230" width="230" height="80" rx="4" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="455.0" y="254" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >«component»</text>
+<text x="455.0" y="273" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#1F2933" font-weight="bold">Gradio server</text>
+<text x="455.0" y="295" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" >127.0.0.1:7860</text>
+<rect x="95" y="335" width="475" height="44" rx="4" fill="#F5F7FA" stroke="#1F2933" stroke-width="1.5"/>
+<text x="332.5" y="359" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" font-weight="bold">PyTorch 2.14 + CUDA, Transformers 5.17</text>
+<rect x="95" y="400" width="475" height="44" rx="4" fill="#F5F7FA" stroke="#1F2933" stroke-width="1.5"/>
+<text x="332.5" y="424" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" font-weight="bold">guards loaded one at a time on the GPU</text>
+<rect x="620" y="150" width="210" height="80" rx="4" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="725.0" y="174" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >«device»</text>
+<text x="725.0" y="193" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#1F2933" font-weight="bold">Web browser</text>
+<text x="725.0" y="215" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" >user of the demo</text>
+<rect x="620" y="270" width="210" height="96" rx="4" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="725.0" y="294" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >«artifact»</text>
+<text x="725.0" y="313" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#1F2933" font-weight="bold">HF cache</text>
+<text x="725.0" y="335" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" >model weights</text>
+<text x="725.0" y="354" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" >(~/.cache/huggingface)</text>
+<rect x="620" y="400" width="210" height="96" rx="4" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="725.0" y="424" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >«artifact»</text>
+<text x="725.0" y="443" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#1F2933" font-weight="bold">data/, results/</text>
+<text x="725.0" y="465" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" >JSONL, scores.csv,</text>
+<text x="725.0" y="484" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" >run_info.json</text>
+<rect x="70" y="510" width="760" height="86" rx="4" fill="#FBEFE6" stroke="#1F2933" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="450.0" y="534" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >«execution environment»</text>
+<text x="450.0" y="553" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#1F2933" font-weight="bold">LM Studio (optional, planned)</text>
+<text x="450.0" y="575" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" >local Qwen3.5 4B / 9B GGUF Q4_K_M as a target LLM or prompted guard</text>
+<polygon points="1000,60 1014,46 1454,46 1440,60" fill="#E8EEF5" stroke="#1F2933" stroke-width="1.5"/>
+<polygon points="1440,60 1454,46 1454,196 1440,210" fill="#E8EEF5" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="1000" y="60" width="440" height="150" rx="0" fill="#F5F7FA" stroke="#1F2933" stroke-width="1.5"/>
+<text x="1014" y="84" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#52606D" >«cloud»</text>
+<text x="1014" y="104" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" fill="#1F2933" font-weight="bold">Hugging Face Hub</text>
+<text x="1014" y="150" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" fill="#1F2933" >Prompt Guard 2, Qwen3Guard, mDeBERTa-v3,</text>
+<text x="1014" y="170" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" fill="#1F2933" >NLLB-200, multilingual-e5; deepset, NotInject</text>
+<polygon points="1000,280 1014,266 1454,266 1440,280" fill="#E8EEF5" stroke="#1F2933" stroke-width="1.5"/>
+<polygon points="1440,280 1454,266 1454,396 1440,410" fill="#E8EEF5" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="1000" y="280" width="440" height="130" rx="0" fill="#F5F7FA" stroke="#1F2933" stroke-width="1.5"/>
+<text x="1014" y="304" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#52606D" >«cloud»</text>
+<text x="1014" y="324" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" fill="#1F2933" font-weight="bold">GitHub</text>
+<text x="1014" y="370" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" fill="#1F2933" >repository + Actions CI (ruff, 120 unit tests)</text>
+<polygon points="1000,480 1014,466 1454,466 1440,480" fill="#E8EEF5" stroke="#1F2933" stroke-width="1.5"/>
+<polygon points="1440,480 1454,466 1454,606 1440,620" fill="#E8EEF5" stroke="#1F2933" stroke-width="1.5"/>
+<rect x="1000" y="480" width="440" height="140" rx="0" fill="#FBEFE6" stroke="#1F2933" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="1014" y="504" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#52606D" >«cloud»</text>
+<text x="1014" y="524" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" fill="#1F2933" font-weight="bold">Cloud GPU (NVIDIA Brev)</text>
+<text x="1014" y="570" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" fill="#1F2933" >planned: fine-tuning (RQ3) and large</text>
+<text x="1014" y="590" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" fill="#1F2933" >guards; same kazinject package</text>
+<polyline points="620,190 570,250" fill="none" stroke="#1F2933" stroke-width="1.5"/>
+<text x="606" y="236" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#52606D" >HTTP</text>
+<polyline points="860,130 1000,130" fill="none" stroke="#1F2933" stroke-width="1.5"/>
+<text x="930.0" y="120" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >HTTPS download</text>
+<polyline points="860,340 1000,340" fill="none" stroke="#1F2933" stroke-width="1.5"/>
+<text x="930.0" y="330" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >git push</text>
+<polyline points="860,550 1000,550" fill="none" stroke="#1F2933" stroke-width="1.5"/>
+<text x="930.0" y="540" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >SSH (planned)</text>
+<polygon points="40,670 846,670 860,684 860,754 40,754" fill="#FFF7D6" stroke="#1F2933" stroke-width="1.5"/>
+<polyline points="846,670 846,684 860,684" fill="none" stroke="#1F2933" stroke-width="1.2"/>
+<text x="50" y="691" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#1F2933" >Everything runs locally with open models: no paid API is needed for the main experiments,</text>
+<text x="50" y="709" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#1F2933" >and no third-party service is attacked. The same package and configs run on a cloud GPU</text>
+<text x="50" y="727" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#1F2933" >for the heavier steps. The orange dashed elements are planned, not yet used.</text>
+</svg>

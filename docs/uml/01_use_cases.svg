@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="960" viewBox="0 0 1500 960">
+<title>KazInject: use case diagram</title>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="330" y="40" width="860" height="890" rx="6" fill="#F5F7FA" stroke="#1F2933" stroke-width="1.5"/>
+<text x="760" y="72" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" fill="#1F2933" font-weight="bold">KazInject toolkit</text>
+<ellipse cx="545" cy="130" rx="185" ry="30" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="545" y="135" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" >Validate dataset (schema)</text>
+<ellipse cx="545" cy="215" rx="185" ry="30" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="545" y="220" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" >Generate attack variants</text>
+<ellipse cx="545" cy="300" rx="185" ry="30" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="545" y="305" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" >Split by group (no leakage)</text>
+<ellipse cx="545" cy="385" rx="185" ry="30" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="545" y="390" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" >Build long-context set (RQ4)</text>
+<ellipse cx="545" cy="480" rx="185" ry="30" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="545" y="485" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" >Evaluate guards</text>
+<ellipse cx="545" cy="585" rx="185" ry="30" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="545" y="590" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" >Calibrate thresholds (FPR ≤ 5%)</text>
+<ellipse cx="545" cy="670" rx="185" ry="30" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="545" y="675" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" >Report and error analysis</text>
+<ellipse cx="545" cy="755" rx="185" ry="30" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="545" y="760" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" >Fine-tune detector (RQ3)</text>
+<ellipse cx="545" cy="860" rx="185" ry="30" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="545" y="865" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" >Measure annotator agreement (κ)</text>
+<ellipse cx="985" cy="160" rx="165" ry="30" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="985" y="165" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" >Convert between scripts</text>
+<ellipse cx="985" cy="290" rx="165" ry="30" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="985" y="295" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" >Normalise text</text>
+<ellipse cx="985" cy="400" rx="165" ry="30" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="985" y="405" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" >Check a text (web demo)</text>
+<ellipse cx="985" cy="510" rx="165" ry="30" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="985" y="515" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" >Make variants (web demo)</text>
+<circle cx="150" cy="344" r="13" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="150" y1="357" x2="150" y2="396" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="126" y1="370" x2="174" y2="370" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="150" y1="396" x2="130" y2="426" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="150" y1="396" x2="170" y2="426" stroke="#1F2933" stroke-width="1.5"/>
+<text x="150" y="448" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" font-weight="bold">Researcher</text>
+<text x="150" y="467" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >(both authors)</text>
+<circle cx="150" cy="774" r="13" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="150" y1="787" x2="150" y2="826" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="126" y1="800" x2="174" y2="800" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="150" y1="826" x2="130" y2="856" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="150" y1="826" x2="170" y2="856" stroke="#1F2933" stroke-width="1.5"/>
+<text x="150" y="878" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" font-weight="bold">Annotator</text>
+<text x="150" y="897" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >(blind labelling)</text>
+<circle cx="1350" cy="454" r="13" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="1350" y1="467" x2="1350" y2="506" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="1326" y1="480" x2="1374" y2="480" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="1350" y1="506" x2="1330" y2="536" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="1350" y1="506" x2="1370" y2="536" stroke="#1F2933" stroke-width="1.5"/>
+<text x="1350" y="558" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#1F2933" font-weight="bold">Demo user</text>
+<text x="1350" y="577" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >supervisor, committee,</text>
+<text x="1350" y="594" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >app developer</text>
+<rect x="1255" y="790" width="210" height="92" rx="4" fill="#FFFFFF" stroke="#1F2933" stroke-width="1.5"/>
+<text x="1360.0" y="814" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#52606D" >«external system»</text>
+<text x="1360.0" y="833" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#1F2933" font-weight="bold">Hugging Face Hub</text>
+<text x="1360.0" y="855" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#1F2933" >models and datasets</text>
+<line x1="176" y1="395" x2="360" y2="130" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="176" y1="395" x2="360" y2="215" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="176" y1="395" x2="360" y2="300" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="176" y1="395" x2="360" y2="385" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="176" y1="395" x2="360" y2="480" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="176" y1="395" x2="360" y2="585" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="176" y1="395" x2="360" y2="670" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="176" y1="395" x2="360" y2="755" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="176" y1="828" x2="360" y2="860" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="1324" y1="485" x2="1150" y2="400" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="1324" y1="485" x2="1150" y2="510" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="730" y1="480" x2="1255" y2="820" stroke="#1F2933" stroke-width="1.5"/>
+<line x1="730" y1="755" x2="1255" y2="850" stroke="#1F2933" stroke-width="1.5"/>
+<polyline points="695,462 870,313" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-dasharray="7 5"/>
+<polyline points="865.4,323.0 870,313 859.4,315.9" fill="none" stroke="#1F2933" stroke-width="1.5"/>
+<text x="742.5" y="375.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#52606D" >«include»</text>
+<polyline points="985,370 985,320" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-dasharray="7 5"/>
+<polyline points="989.6,330.0 985,320 980.4,330.0" fill="none" stroke="#1F2933" stroke-width="1.5"/>
+<text x="995.0" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#52606D" >«include»</text>
+<polyline points="720,205 825,172" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-dasharray="7 5"/>
+<polyline points="816.9,179.4 825,172 814.1,170.6" fill="none" stroke="#1F2933" stroke-width="1.5"/>
+<text x="736.5" y="178.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#52606D" >«include»</text>
+<polyline points="1150,510 1172,510 1172,160 1150,160" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-dasharray="7 5"/>
+<polyline points="1160.0,155.4 1150,160 1160.0,164.6" fill="none" stroke="#1F2933" stroke-width="1.5"/>
+<text x="1100.0" y="339.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#52606D" >«include»</text>
+<polyline points="545,555 545,510" fill="none" stroke="#1F2933" stroke-width="1.5" stroke-dasharray="7 5"/>
+<polyline points="549.6,520.0 545,510 540.4,520.0" fill="none" stroke="#1F2933" stroke-width="1.5"/>
+<text x="555.0" y="536.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#52606D" >«extend»</text>
+<text x="1350" y="945" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" fill="#52606D" >Associations are plain lines; dashed arrows are «include» / «extend».</text>
+</svg>
