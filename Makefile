@@ -1,6 +1,6 @@
 .PHONY: install test lint format demo app
 
-# `make` exists on Linux/WSL/macOS. On Windows type the commands directly (docs/GUIDE_ru.md, part 6).
+# `make` exists on Linux/WSL/macOS. On Windows type the commands directly (docs/GUIDE_ru.md, sections 4-5).
 
 install:
 	pip install -e ".[dev]"

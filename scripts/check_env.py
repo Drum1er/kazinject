@@ -27,7 +27,7 @@ def main() -> int:
 
     torch_version = module_version("torch")
     if torch_version is None:
-        print("PyTorch      : NOT INSTALLED -> see docs/GUIDE_ru.md, step 4")
+        print("PyTorch      : NOT INSTALLED -> see docs/GUIDE_ru.md, section 1")
         ok = False
     else:
         import torch
@@ -42,7 +42,8 @@ def main() -> int:
             print("GPU test     : OK (a matrix multiplication ran on the GPU)")
         else:
             print(
-                "GPU          : NOT AVAILABLE -> check the NVIDIA driver on Windows (guide, step 2)"
+                "GPU          : NOT AVAILABLE -> check the NVIDIA driver and the torch build "
+                "(docs/GUIDE_ru.md, section 1)"
             )
             ok = False
 
