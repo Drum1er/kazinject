@@ -142,19 +142,25 @@ DataSentinel (IEEE S&P 2025); PromptShield (CODASPY 2025). Full entries in
 
 ## Source statistics (AITU rules: >= 20 sources, <= 30% internet, mostly recent)
 
-`python scripts/bib_stats.py docs/references.bib` on 13 December 2026:
+`python scripts/bib_stats.py docs/references.bib` on 14 December 2026:
 
 | | Count | Share |
 |---|---|---|
-| All sources | 58 | 100% |
-| Peer-reviewed (journals, conferences, workshops) | 34 | 59% |
-| arXiv preprints | 14 | 24% |
-| Internet sources (model cards, docs, standards, news) and the AI law | 10 | 17% |
-| Published 2024–2026 | 45 | 78% |
-| Published 2022–2026 | 54 | 93% |
+| All sources | 70 | 100% |
+| Peer-reviewed (journals, conferences, workshops) | 39 | 56% |
+| arXiv preprints | 14 | 20% |
+| Internet sources (model cards, docs, standards, news) and the AI law | 17 | 24% |
+| Published 2024–2026 | 46 | 66% |
+| Published 2022–2026 | 55 | 79% |
 
-Older items are foundational only (Wilson 1927 and Cohen 1960 for statistics; Kozhirbayev &
-Yessenbayev 2020 for Kazakh normalisation; the 2021 alphabet decree). Ask the supervisor whether
+On 14 December 2026 twelve software, library and model sources cited on the pre-defense slides
+were added (PyTorch, Transformers, TensorFlow, Gradio, Streamlit, openpyxl, Label Studio, Ruff,
+GitHub Actions, the ProtectAI v2 and mDeBERTa-v3 model cards, and Efron 1979 for the bootstrap).
+Six of them are undated online documentation; the script counts them as not recent.
+
+Older items are foundational only (Wilson 1927, Cohen 1960 and Efron 1979 for statistics;
+TensorFlow 2016, PyTorch 2019, Gradio 2019 and Transformers 2020 as software we use or compare;
+Kozhirbayev & Yessenbayev 2020 for Kazakh normalisation; the 2021 alphabet decree). Ask the supervisor whether
 arXiv preprints count as academic sources; if not, cite the peer-reviewed version where one exists.
 All entries have author names (the last two were completed on 13 December 2026 from the publisher
 page and the Crossref record).
