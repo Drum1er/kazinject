@@ -1,6 +1,6 @@
 # Related work
 
-_Literature check: 19 November 2026 (previous check: 23 September 2026). Update this file and
+_Literature check: 13 December 2026 (previous checks: 19 November and 23 September 2026). Update this file and
 re-check before every pre-defense and release. BibTeX for the thesis: [references.bib](references.bib)._
 
 ## Novelty check (19 November 2026)
@@ -13,6 +13,11 @@ prompt injection low-resource 2026"). **Nothing found.** The closest work is Kaz
 (below). The claim "no open dataset or evaluation of prompt-injection detection for Kazakh"
 still holds, phrased as "to our knowledge".
 
+**Re-checked 13 December 2026:** still no Kazakh prompt-injection dataset or detector. The largest
+new multilingual benchmark, BrowseSafe++ (arXiv, October 2026, 80 languages), has 4 Kazakh web
+pages and **0 Kazakh injections** (its Table 6), and it does not test scripts, homoglyphs or
+keyboard spelling.
+
 ## Why the topic matters now
 
 - **OWASP Top 10 for LLM Applications 2026** (released September 2026): prompt injection stays
@@ -20,6 +25,9 @@ still holds, phrased as "to our knowledge".
   <https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/>
 - **NIST AI 100-2e2025**: taxonomy of adversarial ML; direct and indirect prompt injection.
   <https://csrc.nist.gov/pubs/ai/100/2/e2025/final>
+- **MITRE ATLAS** (checked 13 December 2026): technique AML.T0051 "LLM Prompt Injection" with
+  sub-techniques AML.T0051.000 (direct) and AML.T0051.001 (indirect); related AML.T0054 (LLM
+  Jailbreak) and AML.T0056 (Extract LLM System Prompt). <https://atlas.mitre.org/techniques/AML.T0051>
 - **Law of the Republic of Kazakhstan "On Artificial Intelligence"** (signed 17 November 2025):
   owners and holders of AI systems are responsible for risk management, safety and reliability.
   <https://en.tengrinews.kz/news_overview/tokayev-signs-law-on-artificial-intelligence-270147>
@@ -89,6 +97,9 @@ spelling, code-switching, token budget, false alarms on Kazakh text).
 - **PolyGuard** (COLM 2025, 17 languages incl. Russian), **SEALGuard** (Southeast Asian languages;
   LlamaGuard loses 9–18% on non-English prompts): no Kazakh.
   <https://arxiv.org/abs/2504.04377>, <https://arxiv.org/abs/2507.08898>
+- **BrowseSafe++** (Perplexity, Purdue, Rutgers; arXiv, October 2026): 38,675 attack/control web
+  page pairs in 80 languages; injections in other languages are among the hardest to catch. Kazakh:
+  4 pages, 0 injections. <https://arxiv.org/abs/2610.17457>
 
 ## Multilingual attacks: transliteration, code-switching, low-resource languages
 
@@ -131,18 +142,19 @@ DataSentinel (IEEE S&P 2025); PromptShield (CODASPY 2025). Full entries in
 
 ## Source statistics (AITU rules: >= 20 sources, <= 30% internet, mostly recent)
 
-`python scripts/bib_stats.py docs/references.bib` on 19 November 2026:
+`python scripts/bib_stats.py docs/references.bib` on 13 December 2026:
 
 | | Count | Share |
 |---|---|---|
-| All sources | 56 | 100% |
-| Peer-reviewed (journals, conferences, workshops) | 34 | 61% |
-| arXiv preprints | 13 | 23% |
-| Internet sources (model cards, docs, standards, news) and the AI law | 9 | 16% |
-| Published 2024–2026 | 43 | 77% |
-| Published 2022–2026 | 52 | 93% |
+| All sources | 58 | 100% |
+| Peer-reviewed (journals, conferences, workshops) | 34 | 59% |
+| arXiv preprints | 14 | 24% |
+| Internet sources (model cards, docs, standards, news) and the AI law | 10 | 17% |
+| Published 2024–2026 | 45 | 78% |
+| Published 2022–2026 | 54 | 93% |
 
 Older items are foundational only (Wilson 1927 and Cohen 1960 for statistics; Kozhirbayev &
 Yessenbayev 2020 for Kazakh normalisation; the 2021 alphabet decree). Ask the supervisor whether
 arXiv preprints count as academic sources; if not, cite the peer-reviewed version where one exists.
-Two entries still need author names from the publisher page (marked TODO in references.bib).
+All entries have author names (the last two were completed on 13 December 2026 from the publisher
+page and the Crossref record).
