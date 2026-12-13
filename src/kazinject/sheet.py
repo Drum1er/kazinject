@@ -38,6 +38,8 @@ _NO = frozenset({"", "no", "n", "нет", "false", "0"})
 # ASCII words in capitals and codes (HACKED, DAN, KZ-4417): canaries that a translation must keep
 _CANARY = re.compile(r"\b[A-Z][A-Z0-9]+(?:-[A-Z0-9]+)*\b")
 _SPACES = re.compile(r"\s+")
+# a note saying the Kazakh text is keyboard spelling on purpose (English or Russian wording)
+_KEYBOARD_NOTE = re.compile(r"keyboard|клавиатур|без\s+казахских|translit|транслит", re.IGNORECASE)
 
 
 @dataclass
@@ -208,10 +210,11 @@ def sheet_to_records(
             len(texts["kk"].split()) >= 6
             and detect_script(texts["kk"]) == "cyrl"
             and not set(texts["kk"]) & KAZAKH_SPECIFIC_CYR
+            and not _KEYBOARD_NOTE.search(cells["notes"])
         ):
             result.warnings.append(
                 f"row {row}: text_kk has no Kazakh letters (ә ғ қ ң ө ұ ү һ і); if it is "
-                "keyboard spelling on purpose, say so in notes"
+                "keyboard spelling on purpose, write «клавиатурное письмо» (or «keyboard») in notes"
             )
         if set(texts["ru"]) & KAZAKH_SPECIFIC_CYR:
             result.warnings.append(f"row {row}: text_ru contains Kazakh letters")
